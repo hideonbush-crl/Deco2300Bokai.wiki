@@ -1,0 +1,1 @@
+Hi, this is bokai’s week 1 journal. Welcome!
