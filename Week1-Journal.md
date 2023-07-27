@@ -17,8 +17,19 @@ Known Unity and Arduino
 6. Climate and weather warning - Hurricane weather warnings around the coastline
 7. Dissemination of sustainable energy - Eco-friendly Power Generation Bicycle
 8. Rubbish classification - Automatic identification of waste separation bins
-9. Regulation of Uncivilised Behaviour
+9. Regulation of Uncivilised Behaviour - 
 10. Regulation of dangerous driving behaviour
+
+Others idea's problems:
+1. Miss the DEADline?Money BURNED.
+Why burn the money xd?
+Whos money in there?
+Can user use others money?
+What if what's inside isn't money?
+What about security issues?
+How do you burn it?
+
+
 
 
 
