@@ -1,6 +1,7 @@
 Hi, this is bokai’s week 1 journal. Welcome!
 
 # Week1
+Learn Unity and Arduino
 
 ## Three challenges 
 1. Social interventions
