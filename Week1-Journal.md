@@ -9,17 +9,16 @@ Known Unity and Arduino
 3. Make it better - for social good
 
 ## Concept (10 ideas)
-1. Music sharing - Empathy
-2. Food health
-3. Mental health
+1. Music sharing - Empathy, Making friends
+2. Food health - Recipes, food health monitoring
+3. Mental health - Relieve anxiety and help by addressing the causes of anxiety
 4. Education - language learning
-5. Wildlife protection
-6. Climate and weather warning
-7. Dissemination of sustainable energy
-8. Rubbish classification
-9. Making friends
-10. Regulation of Uncivilised Behaviour
-11. Regulation of dangerous driving behaviour
+5. Wildlife protection - Habitat conservation, environmental protection
+6. Climate and weather warning - Hurricane weather warnings around the coastline
+7. Dissemination of sustainable energy - Eco-friendly Power Generation Bicycle
+8. Rubbish classification - Automatic identification of waste separation bins
+9. Regulation of Uncivilised Behaviour
+10. Regulation of dangerous driving behaviour
 
 
 
