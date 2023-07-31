@@ -1,1 +1,10 @@
 Welcome to my week2 Journal!
+## What I think is prototype?
+1. It can be a simulation of the original project or before the project.
+2. Help us doing user testing and evaluation for our project.
+3. To find better ideas for interaction and UI design from users.
+4. It’s a good way for me to make some improvements before my project is starting.
+
+## Any prototype before?
+Yes, I create plenty of prototype for web and app before.
+(My prototype before)
