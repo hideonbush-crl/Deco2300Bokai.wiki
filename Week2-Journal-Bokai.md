@@ -11,5 +11,5 @@ Yes, I create plenty of prototype for web and app before.
 
 ## Form of prototype 
 1. Off-line prototype 
-Low-fidelity prototype, Sketches, storyboard, persona.
+Sketches, storyboard, persona.
 2. 
