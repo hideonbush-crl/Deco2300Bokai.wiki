@@ -8,3 +8,8 @@ Welcome to my week2 Journal!
 ## Any prototype before?
 Yes, I create plenty of prototype for web and app before.
 (My prototype before)
+
+## Form of prototype 
+1. Off-line prototype 
+Low-fidelity prototype, Sketches, storyboard, persona.
+2. 
