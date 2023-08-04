@@ -12,3 +12,5 @@ Yes, I create plenty of prototype for web and app before.
 ## Form of prototype 
 1. Off-line prototype  _  Sketches, storyboard, persona.
 2. On-line prototype  _  digitally mock up.
+
+## Designing ideas
