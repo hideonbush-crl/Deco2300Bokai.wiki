@@ -5,7 +5,7 @@ Welcome to my week2 Journal!
 3. To find better ideas for interaction and UI design from users.
 4. It’s a good way for me to make some improvements before my project is starting.
 
-## Any prototype before?
+## Any prototype before?(LEC)
 Yes, I create plenty of prototype for web and app before.
 (My prototype before)
 
