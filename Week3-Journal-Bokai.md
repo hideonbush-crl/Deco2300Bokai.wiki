@@ -6,3 +6,5 @@ Find Acceptance, Usability, Functionality, Experience.
 1. The voice commands gonna be hard to memorize for users. <br>
 2. Use mouse maybe be faster than eye-gaze.
 3. Eye-gaze is not synchronous with voice commands.
+## Exercise - part 2: Test Plan
+1. Collect the tree.
