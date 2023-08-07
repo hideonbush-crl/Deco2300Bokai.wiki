@@ -2,3 +2,7 @@ Welcome to my week 3 journal page!
 ## Evaluation
 1. Testing session <br>
 Find Acceptance, Usability, Functionality, Experience.
+## Exercise - part 1: Hypotheses
+1. The voice commands gonna be hard to memorize for users. <br>
+2. Use mouse maybe be faster than eye-gaze.
+3. Eye-gaze is not synchronous with voice commands.
