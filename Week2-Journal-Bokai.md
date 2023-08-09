@@ -15,3 +15,8 @@ Yes, I create plenty of prototype for web and app before.
 
 ## Exercise: IDEATION is fun
 I want to use haptic feedback to help drivers keep safe during a long way drive.
+1. How do you ensure that the driver is safe while using it?
+2. In what way does haptic feedback alert the driver?
+3. Do drivers fail to follow safety tips for personal reasons?
+
+
