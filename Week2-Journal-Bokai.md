@@ -14,5 +14,4 @@ Yes, I create plenty of prototype for web and app before.
 2. On-line prototype  _  digitally mock up.
 
 ## Exercise: IDEATION is fun
-
-
+I want to use haptic feedback to help drivers keep safe during a long way drive.
