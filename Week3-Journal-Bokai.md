@@ -8,3 +8,4 @@ Find Acceptance, Usability, Functionality, Experience.
 3. Eye-gaze is not synchronous with voice commands.
 ## Exercise - part 2: Test Plan
 1. Collect the tree.
+2. Pick up the cube.
