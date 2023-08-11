@@ -13,3 +13,4 @@ Find Acceptance, Usability, Functionality, Experience.
 ## Tutorial
 
 ## Studio
+### Exercise - Evaluation & Plan:
