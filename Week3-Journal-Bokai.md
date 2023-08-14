@@ -14,3 +14,6 @@ Find Acceptance, Usability, Functionality, Experience.
 
 ## Studio
 ### Exercise - Evaluation & Plan:
+
+
+## Changes on ideation.
