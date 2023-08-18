@@ -9,3 +9,7 @@ Change:
 ## Blackboard redesign
 horizontal: I want to redesign the flow that find my grade and the feedback of my assessment.
 vertical：submit assessment.
+
+## Studio
+Prepare for test session.<br>
+My final concpet is a share music game.
