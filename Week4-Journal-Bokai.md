@@ -1,7 +1,6 @@
 Welcome to my week4 Journal!
 
-## Lecture
-
+# lecture
 ## Redesign
 Good port: The task menu has very clear icons to show what do they mean.
 Change:
