@@ -1,0 +1,1 @@
+Welcome to my week 5 journal.
