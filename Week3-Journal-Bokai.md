@@ -14,6 +14,8 @@ Find Acceptance, Usability, Functionality, Experience.
 
 ## Studio
 ### Exercise - Evaluation & Plan:
+![image](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/9709737e-2369-4bc2-af4d-f1ba9c98a0c9)
+
 
 
 ## Changes on ideation.
