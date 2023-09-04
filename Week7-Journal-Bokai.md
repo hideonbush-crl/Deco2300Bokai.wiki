@@ -51,6 +51,30 @@ Here are the tokens (objects interacted with) in The Legend of Zelda:
 
 5. **Heart Containers:** These items increase Link's maximum health, allowing him to endure more damage.
 
+<br>
 
+**For WeChat:**
+
+1. **Gesture Control:** Users can interact with WeChat using gestures, such as swiping with their fingers to navigate through chat history, switch tabs, or zoom in and out of images.
+
+2. **Physical Stickers:** Users can apply physical stickers onto their smartphone screens that interact with WeChat, allowing them to send emojis or animations.
+
+3. **Physical Interaction Devices:** Similar to Nintendo Switch Joy-Con controllers, users can connect physical devices to their phones to engage in actual physical actions when playing games or interacting within WeChat.
+
+**For The Legend of Zelda:**
+
+1. **Gesture Swordplay:** With the use of an actual sword-like controller, the game can simulate character swordplay actions by recognizing the player's sword swings.
+
+2. **Virtual Reality Headset:** In a virtual reality version of "The Legend of Zelda," players can immerse themselves in locations like the Gerudo Desert by wearing VR headsets.
+
+3. **Real-world Maps Interacting with the Game:** Physical locations marked on real-world maps can correspond to in-game locations, allowing players to locate and interact with them in the real world, influencing in-game events and quests.
+
+**For Google Chrome:**
+
+1. **Gesture Browsing:** Users can navigate web pages through gestures using gesture-sensing devices, similar to the hand gestures in "Minority Report."
+
+2. **Physical Bookmarks:** Users can employ smart physical bookmarks that they place on web pages and tap to open, providing a more intuitive way to manage bookmarks.
+
+3. **Virtual Reality Browsing:** With virtual reality headsets, users can enter a virtual world within the browser and browse and interact with web pages in a 3D space using gestures and visual interactions.
 
 
