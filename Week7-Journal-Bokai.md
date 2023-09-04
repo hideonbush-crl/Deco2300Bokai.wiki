@@ -26,7 +26,7 @@ When using Google Chrome, users interact with the following objects:
 4. **Mouse Cursor:** Pointed and clicked on various webpage elements.
 5. **Keyboard:** Used for typing URLs, searches, and keyboard shortcuts.
 
-Certainly, here are the tokens (objects interacted with) in WeChat:
+Here are the tokens (objects interacted with) in WeChat:
 
 1. **Chat Conversations:** Users interact with chat conversations to send and receive messages, emojis, images, videos, and voice messages.
 
@@ -39,7 +39,7 @@ Certainly, here are the tokens (objects interacted with) in WeChat:
 5. **Official Accounts:** Official Accounts represent businesses, organizations, or celebrities. Users can interact with them to follow updates, receive news, or access services.
 
 
-Certainly, here are the tokens (objects interacted with) in The Legend of Zelda:
+Here are the tokens (objects interacted with) in The Legend of Zelda:
 
 1. **Link:** The main character and protagonist of the series, Link is controlled by the player and interacts with the game world through actions such as movement, combat, and puzzle-solving.
 
