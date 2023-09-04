@@ -17,4 +17,12 @@ Tap on touchscreen devices.
 Voice search using the microphone icon.
 Install extensions for added features.
 
-<br>
+<br><br><br>
+When using Google Chrome, users interact with the following objects:
+
+1. **Tabs:** Used to open different web pages in the browser.
+2. **Address Bar:** Used to input URLs or search queries.
+3. **Links and Buttons:** Clicked to navigate to other pages or perform actions.
+4. **Mouse Cursor:** Pointed and clicked on various webpage elements.
+5. **Keyboard:** Used for typing URLs, searches, and keyboard shortcuts.
+
