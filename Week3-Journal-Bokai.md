@@ -11,6 +11,7 @@ Find Acceptance, Usability, Functionality, Experience.
 2. Pick up the cube.
 
 ## Tutorial
+![image](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/5141a253-9c6b-48ca-b3c3-9b537e0e6309)
 
 ## Studio
 ### Exercise - Evaluation & Plan:
@@ -19,3 +20,4 @@ Find Acceptance, Usability, Functionality, Experience.
 
 
 ## Changes on ideation.
+I would choose a better interaction. Getting away from keyboard and mouse interaction.
