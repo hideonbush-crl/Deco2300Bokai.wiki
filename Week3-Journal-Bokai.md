@@ -10,6 +10,8 @@ Find Acceptance, Usability, Functionality, Experience.
 1. Collect the tree.
 2. Pick up the cube.
 
+Ask users 3 questions about the final concept.
+
 ## Tutorial
 ![image](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/5141a253-9c6b-48ca-b3c3-9b537e0e6309)
 
