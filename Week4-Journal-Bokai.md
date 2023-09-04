@@ -10,6 +10,7 @@ horizontal: I want to redesign the flow that find my grade and the feedback of m
 vertical：submit assessment.
 
 ## Arduino set up in lecture
+![image](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/a90e8fb6-1530-4e8c-a435-76cf14519d97)
 
 ## Studio
 Prepare for test session.<br>
