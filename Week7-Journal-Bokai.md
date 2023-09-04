@@ -26,3 +26,31 @@ When using Google Chrome, users interact with the following objects:
 4. **Mouse Cursor:** Pointed and clicked on various webpage elements.
 5. **Keyboard:** Used for typing URLs, searches, and keyboard shortcuts.
 
+Certainly, here are the tokens (objects interacted with) in WeChat:
+
+1. **Chat Conversations:** Users interact with chat conversations to send and receive messages, emojis, images, videos, and voice messages.
+
+2. **Contacts:** Contacts represent individual users or groups. Users can interact with contacts to initiate chats or access group conversations.
+
+3. **Moments:** Moments are posts shared by users. Users can interact by liking, commenting, and sharing these posts.
+
+4. **Mini Programs:** Mini Programs are lightweight apps within WeChat. Users can interact with Mini Programs for various services like shopping, gaming, and more.
+
+5. **Official Accounts:** Official Accounts represent businesses, organizations, or celebrities. Users can interact with them to follow updates, receive news, or access services.
+
+
+Certainly, here are the tokens (objects interacted with) in The Legend of Zelda:
+
+1. **Link:** The main character and protagonist of the series, Link is controlled by the player and interacts with the game world through actions such as movement, combat, and puzzle-solving.
+
+2. **Princess Zelda:** Often a key character in the series, Princess Zelda can be a source of guidance, quest objectives, and important story elements.
+
+3. **Sword and Shield:** These are Link's primary weapons and tools for combat and protection.
+
+4. **Rupees:** The in-game currency used to purchase items, upgrades, and services.
+
+5. **Heart Containers:** These items increase Link's maximum health, allowing him to endure more damage.
+
+
+
+
