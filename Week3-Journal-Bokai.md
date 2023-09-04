@@ -22,4 +22,4 @@ Ask users 3 questions about the final concept.
 
 
 ## Changes on ideation.
-I would choose a better interaction. Getting away from keyboard and mouse interaction.
+I would choose a better interaction. Getting away from keyboard and mouse interaction.The interaction will match the user's initial impression of the prototype.
