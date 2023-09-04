@@ -7,7 +7,7 @@ Welcome to my week2 Journal!
 
 ## Any prototype before?(LEC)
 Yes, I create plenty of prototype for web and app before.
-(My prototype before)
+([My prototype before](https://www.figma.com/file/hhv1HLasijNqs9FufjzFU7/team-grus?type=design&node-id=0-1&mode=design&t=gxXmNR3FIDL9r2un-0))
 
 ## Form of prototype 
 1. Off-line prototype  _  Sketches, storyboard, persona.
