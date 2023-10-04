@@ -1,4 +1,4 @@
-Welcome to my week 8 journal!
+Welcome to my week 9 journal!
 
 ## Lecture exercise 
 ![tacohead](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/b9145083-5a23-4a45-b6a1-f12a656370a4)
