@@ -3,6 +3,7 @@ Welcome to my week 9 journal!
 ## Lecture exercise 
 ![tacohead](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/b9145083-5a23-4a45-b6a1-f12a656370a4)<br>
 In this week'slecture we learned about XR and AR related knowledge. We tried to make taco head using lens studio for XR exercise.
+![image](https://github.com/hideonbush-crl/Deco2300Bokai/assets/84514165/4a718cc7-6f18-4be1-a1d3-969656ebeb4f)
 
 
 ## Tutorial
