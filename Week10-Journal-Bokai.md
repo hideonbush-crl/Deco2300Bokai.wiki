@@ -1,0 +1,1 @@
+welcome to my week10 journal1！
